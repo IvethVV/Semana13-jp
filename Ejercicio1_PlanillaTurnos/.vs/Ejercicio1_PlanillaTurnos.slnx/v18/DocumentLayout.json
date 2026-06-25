@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\Semana 13\\Ejercicio1_PlanillaTurnos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09E4A644-930F-4D8F-9271-DF742E56CF7E}|Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos.csproj|c:\\users\\iveth\\onedrive\\escritorio\\tareas\\segundo ciclo\\fundamentos de algoritmos\\semana 13\\ejercicio1_planillaturnos\\ejercicio1_planillaturnos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09E4A644-930F-4D8F-9271-DF742E56CF7E}|Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos.csproj|solutionrelative:ejercicio1_planillaturnos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09E4A644-930F-4D8F-9271-DF742E56CF7E}|Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos.csproj|c:\\users\\iveth\\onedrive\\escritorio\\tareas\\segundo ciclo\\fundamentos de algoritmos\\semana 13\\ejercicio1_planillaturnos\\ejercicio1_planillaturnos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09E4A644-930F-4D8F-9271-DF742E56CF7E}|Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos.csproj|solutionrelative:ejercicio1_planillaturnos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09E4A644-930F-4D8F-9271-DF742E56CF7E}|Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos.csproj|c:\\users\\iveth\\onedrive\\escritorio\\tareas\\segundo ciclo\\fundamentos de algoritmos\\semana 13\\ejercicio1_planillaturnos\\ejercicio1_planillaturnos\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09E4A644-930F-4D8F-9271-DF742E56CF7E}|Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos.csproj|solutionrelative:ejercicio1_planillaturnos\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\Semana 13\\Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Ejercicio1_PlanillaTurnos\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\Semana 13\\Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos\\Form1.Designer.cs",
+              "RelativeToolTip": "Ejercicio1_PlanillaTurnos\\Form1.Designer.cs",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAABsBAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T15:49:16.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\Semana 13\\Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos\\Form1.cs",
+              "RelativeDocumentMoniker": "Ejercicio1_PlanillaTurnos\\Form1.cs",
+              "ToolTip": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\Semana 13\\Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos\\Form1.cs",
+              "RelativeToolTip": "Ejercicio1_PlanillaTurnos\\Form1.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAmwCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T15:23:49.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\Semana 13\\Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos\\Form1.cs",
+              "RelativeDocumentMoniker": "Ejercicio1_PlanillaTurnos\\Form1.cs",
+              "ToolTip": "C:\\Users\\iveth\\OneDrive\\Escritorio\\TAREAS\\SEGUNDO CICLO\\FUNDAMENTOS DE ALGORITMOS\\Semana 13\\Ejercicio1_PlanillaTurnos\\Ejercicio1_PlanillaTurnos\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio1_PlanillaTurnos\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T15:01:56.353Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.exe.config
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.exe
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\bin\Debug\Ejercicio1_PlanillaTurnos.pdb
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.AssemblyReference.cache
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.Form1.resources
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.Properties.Resources.resources
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.GenerateResource.cache
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.csproj.CoreCompileInputs.cache
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.exe
+C:\Users\iveth\OneDrive\Escritorio\TAREAS\SEGUNDO CICLO\FUNDAMENTOS DE ALGORITMOS\Semana 13\Ejercicio1_PlanillaTurnos\Ejercicio1_PlanillaTurnos\obj\Debug\Ejercicio1_PlanillaTurnos.pdb
